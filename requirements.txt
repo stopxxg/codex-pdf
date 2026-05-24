@@ -1,0 +1,4 @@
+# Requires Python 3.9+
+PyMuPDF>=1.23.0
+python-docx>=0.8.11
+pytest>=8.0.0

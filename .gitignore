@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.zip
+.claude/scheduled_tasks.json
+annotated_pdfs/
+_artifacts/
+_candidates/
+BBB/
+batch_proofread_log.json
+.env
+.venv/
+scripts/docx/
